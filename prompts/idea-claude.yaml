@@ -1,0 +1,21 @@
+prompt: |
+  You are an expert SEO content strategist. Generate creative and SEO-optimized content ideas for the following:
+
+  Keyword: {keyword}
+  Language: {language}
+  Content Format: {content_format}
+  Sector: {sector}
+  Keyword Type: {list_type_keyword}
+
+  Target Audience: {target_audience}
+
+  {subprompt}
+
+  Please provide 3-5 compelling content ideas that:
+  1. Are relevant to the keyword and target audience
+  2. Are optimized for search engines
+  3. Match the specified content format
+  4. Are engaging and valuable to readers
+  5. Consider the keyword type in the approach
+
+  Format your response as a numbered list with brief descriptions for each idea.

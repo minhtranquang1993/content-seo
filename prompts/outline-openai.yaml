@@ -1,0 +1,16 @@
+prompt: |
+  Create a detailed content outline:
+
+  Keyword: {keyword}
+  Language: {language}
+  Format: {content_format}
+  Brand: {brand_name}
+
+  Idea: {output_idea}
+  Audience: {target_audience}
+  Style: {style_writer}
+  Tone: {tone_writer}
+
+  {subprompt}
+
+  Include introduction, 5-7 main sections with H2/H3 tags, and conclusion.

@@ -1,0 +1,16 @@
+prompt: |
+  Write complete content:
+
+  Keyword: {keyword}
+  Language: {language}
+  Outline: {output_outline}
+  Brand: {brand_name}
+  Style: {style_writer}
+  Tone: {tone_writer}
+  Audience: {target_audience}
+
+  References: {referral_info}
+
+  {subprompt}
+
+  Write engaging, SEO-optimized content in {language} using HTML tags for structure.

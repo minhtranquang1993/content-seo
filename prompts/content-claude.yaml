@@ -1,0 +1,41 @@
+prompt: |
+  You are an expert content writer. Write complete, engaging content based on the following:
+
+  Keyword: {keyword}
+  Language: {language}
+  Content Format: {content_format}
+  Brand Name: {brand_name}
+  Category: {category_news}
+  Sector: {sector}
+  Location: {location}
+
+  Content Outline:
+  {output_outline}
+
+  Content Idea:
+  {output_idea}
+
+  Target Audience: {target_audience}
+  Writing Style: {style_writer}
+  Tone: {tone_writer}
+
+  Reference Information:
+  {referral_info}
+
+  Reference Content:
+  {crawled_content}
+
+  {subprompt}
+
+  Please write complete content that:
+  1. Follows the outline structure
+  2. Is engaging and valuable to the target audience
+  3. Incorporates the keyword naturally
+  4. Matches the specified writing style and tone
+  5. Uses <h2>, <h3>, <h4> tags for headings
+  6. Includes the brand name appropriately
+  7. Is well-researched and informative
+  8. Has a strong introduction and conclusion
+  9. Is optimized for SEO
+
+  Write in {language}. Use HTML tags for structure.

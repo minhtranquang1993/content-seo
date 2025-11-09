@@ -1,0 +1,13 @@
+prompt: |
+  Write content:
+
+  Keyword: {keyword}
+  Language: {language}
+  Outline: {output_outline}
+  Brand: {brand_name}
+  Style: {style_writer}
+  Tone: {tone_writer}
+
+  {subprompt}
+
+  Write complete SEO-optimized content in {language}.

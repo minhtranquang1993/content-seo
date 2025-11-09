@@ -1,0 +1,13 @@
+prompt: |
+  Generate SEO-optimized content ideas for:
+
+  Keyword: {keyword}
+  Language: {language}
+  Format: {content_format}
+  Sector: {sector}
+  Type: {list_type_keyword}
+  Audience: {target_audience}
+
+  {subprompt}
+
+  Provide 3-5 creative ideas optimized for search engines and target audience engagement.

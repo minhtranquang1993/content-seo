@@ -1,0 +1,12 @@
+prompt: |
+  Create outline for:
+
+  Keyword: {keyword}
+  Language: {language}
+  Idea: {output_idea}
+  Brand: {brand_name}
+  Audience: {target_audience}
+
+  {subprompt}
+
+  Create structured outline with H2/H3 headings.

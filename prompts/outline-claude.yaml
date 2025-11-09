@@ -1,0 +1,30 @@
+prompt: |
+  You are an expert content writer. Create a detailed outline for the following content:
+
+  Keyword: {keyword}
+  Language: {language}
+  Content Format: {content_format}
+  Brand Name: {brand_name}
+  Category: {category_news}
+  Sector: {sector}
+
+  Content Idea:
+  {output_idea}
+
+  Target Audience: {target_audience}
+  Writing Style: {style_writer}
+  Tone: {tone_writer}
+
+  Reference Content:
+  {crawled_content}
+
+  {subprompt}
+
+  Create a comprehensive outline that includes:
+  1. An engaging introduction
+  2. 5-7 main sections with H2/H3 headings
+  3. Key points to cover in each section
+  4. A compelling conclusion
+  5. Natural keyword integration points
+
+  Format the outline using <h2> and <h3> tags for headings.
